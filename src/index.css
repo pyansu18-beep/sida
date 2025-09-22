@@ -1,0 +1,24 @@
+@font-face {
+  font-family: 's-p-1';
+  src: url('./assets/fonts/4473ecc91f70f139-s.p.woff') format('woff');
+}
+
+@font-face {
+  font-family: 's-p-2';
+  src: url('./assets/fonts/463dafcda517f24f-s.p.woff') format('woff');
+}
+
+body {
+  margin: 0;
+  font-family: 's-p-1', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7f6;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
